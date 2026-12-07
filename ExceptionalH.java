@@ -29,17 +29,17 @@ public static void main(String[] args) {
     // }
 
 
-    // int balance = 5000;
-    // int  withdrow = 7000;
-    // try  {
-    //     if (withdrow > balance) {
-    //         throw new Exception();
-    //     }
-    //     balance = balance - withdrow;
-    //     IO.println("balance");
-    // }catch (Exception exception) {
-    //     IO.println("Insufficient Balnace");
-    // }
+    int balance = 5000;
+    int  withdrow = 7000;
+    try  {
+        if (withdrow > balance) {
+            throw new Exception();
+        }
+        balance = balance - withdrow;
+        IO.println("balance");
+    }catch (Exception exception) {
+        IO.println("Insufficient Balnace");
+    }
 
 }
  

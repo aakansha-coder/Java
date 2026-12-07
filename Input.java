@@ -12,7 +12,7 @@ public class Input {
         // a >= b
 
 
-
+        
         // Scanner sc = new Scanner(System.in);
         // // IO.println("Input Your Age : ");
         // IO.println("Input Your Name : ");
